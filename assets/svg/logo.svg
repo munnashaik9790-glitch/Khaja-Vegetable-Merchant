@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 100" width="100%" height="100%">
+  <defs>
+    <!-- Gradients -->
+    <linearGradient id="leafGrad" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0B3B2C" />
+      <stop offset="50%" stop-color="#166540" />
+      <stop offset="100%" stop-color="#22C55E" />
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#EAB308" />
+      <stop offset="100%" stop-color="#D97706" />
+    </linearGradient>
+    <linearGradient id="basketGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1E3A2B" />
+      <stop offset="100%" stop-color="#0B231A" />
+    </linearGradient>
+    
+    <!-- Subtle drop shadow -->
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="2" stdDeviation="2" flood-color="#000000" flood-opacity="0.15" />
+    </filter>
+  </defs>
+
+  <!-- Logo Mark Group -->
+  <g transform="translate(10, 10)">
+    <!-- Outer Woven Basket Shape -->
+    <path d="M 15 50 C 15 72, 30 82, 50 82 C 70 82, 85 72, 85 50 Z" fill="url(#basketGrad)" filter="url(#shadow)" />
+    
+    <!-- Basket Weave Lines -->
+    <path d="M 22 55 L 78 55 M 28 65 L 72 65 M 36 74 L 64 74" stroke="#22C55E" stroke-width="1.5" stroke-linecap="round" opacity="0.4" fill="none" />
+    <path d="M 35 50 L 40 80 M 50 50 L 50 82 M 65 50 L 60 80" stroke="#22C55E" stroke-width="1.5" stroke-linecap="round" opacity="0.3" fill="none" />
+
+    <!-- Fresh Leaf 1 (Left / Back) -->
+    <path d="M 50 52 C 30 40, 20 25, 32 10 C 46 12, 52 28, 50 52 Z" fill="url(#leafGrad)" />
+    
+    <!-- Fresh Leaf 2 (Right / Main) -->
+    <path d="M 48 54 C 68 42, 82 22, 68 8 C 52 10, 44 30, 48 54 Z" fill="url(#leafGrad)" opacity="0.9" />
+    
+    <!-- Leaf Center Stem Lines -->
+    <path d="M 42 35 C 38 25, 34 18, 34 14" stroke="#86EFAC" stroke-width="1.5" stroke-linecap="round" fill="none" opacity="0.6"/>
+    <path d="M 54 36 C 58 26, 64 16, 66 12" stroke="#86EFAC" stroke-width="1.5" stroke-linecap="round" fill="none" opacity="0.8"/>
+
+    <!-- Subtle Golden Produce Accent Dot / Sun -->
+    <circle cx="50" cy="30" r="6" fill="url(#accentGrad)" />
+
+    <!-- Minimal KVM Monogram Overlay inside Emblem -->
+    <path d="M 43 60 L 43 72 M 43 66 L 49 60 M 43 66 L 49 72" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+    <path d="M 53 60 L 56 72 L 59 60" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  </g>
+
+  <!-- Typography Group -->
+  <g transform="translate(105, 0)">
+    <!-- Primary Title: KHAJA -->
+    <text x="0" y="42" font-family="'Outfit', 'Plus Jakarta Sans', system-ui, sans-serif" font-weight="800" font-size="30" fill="#0B3B2C" letter-spacing="1.5">
+      KHAJA
+    </text>
+    
+    <!-- Subtitle: VEGETABLE MERCHANT -->
+    <text x="0" y="66" font-family="'Outfit', 'Plus Jakarta Sans', system-ui, sans-serif" font-weight="700" font-size="14" fill="#166540" letter-spacing="3">
+      VEGETABLE MERCHANT
+    </text>
+
+    <!-- Tagline: NANDYALA • WHOLESALE & BULK -->
+    <text x="0" y="82" font-family="'Plus Jakarta Sans', sans-serif" font-weight="600" font-size="9" fill="#64748B" letter-spacing="1.5">
+      NANDYALA • WHOLESALE &amp; BULK SUPPLY
+    </text>
+  </g>
+</svg>
